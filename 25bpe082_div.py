@@ -1,0 +1,6 @@
+def div():
+      a=int(input("enter"))
+      b=int(input("enter"))
+      c=a/b
+      print(a,"/",b,"=",c)
+div()
